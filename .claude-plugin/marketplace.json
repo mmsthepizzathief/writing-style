@@ -1,0 +1,13 @@
+{
+  "name": "writing-style",
+  "owner": {
+    "name": "mmsthepizzathief"
+  },
+  "plugins": [
+    {
+      "name": "writing-style",
+      "source": "./",
+      "description": "Writing style discipline for any prose meant to be read by a human. Eliminates filler, verbal overkill, weak language, and AI-flavored slop. Includes detailed guidance for RFP responses."
+    }
+  ]
+}

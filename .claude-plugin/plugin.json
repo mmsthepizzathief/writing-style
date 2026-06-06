@@ -1,0 +1,19 @@
+{
+  "name": "writing-style",
+  "version": "0.1.0",
+  "description": "Writing style discipline for any prose meant to be read by a human — documentation, RFP responses, emails, commit messages. Eliminates filler, verbal overkill, weak language, and AI-flavored slop.",
+  "author": {
+    "name": "mmsthepizzathief"
+  },
+  "homepage": "https://github.com/mmsthepizzathief/writing-style",
+  "repository": "https://github.com/mmsthepizzathief/writing-style",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "style",
+    "prose",
+    "documentation",
+    "rfp",
+    "editing"
+  ]
+}
