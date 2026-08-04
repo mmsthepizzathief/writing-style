@@ -1,6 +1,6 @@
 # writing-style
 
-A Claude Code plugin that applies a strict writing-style discipline to any prose Claude generates for a human reader — documentation, RFP responses, emails, commit messages, error messages, explanations, reports, UI copy, and code comments.
+A Claude Code plugin that applies a strict writing-style discipline to any prose Claude generates for a human reader.
 
 The skill eliminates filler, verbal overkill, hedging, AI-flavored meta-claims, and bare adjectives posing as evidence. It enforces active voice, citation discipline, and a no-em-dash, no-rhetorical-escalation house style.
 
@@ -42,7 +42,7 @@ Then in Claude Code:
 
 ## Usage
 
-Once installed, the skill activates automatically whenever Claude generates prose for human reading. No slash command needed — the description's trigger phrasing handles invocation.
+Once installed, the skill activates automatically whenever Claude generates prose for human reading.
 
 To force activation, mention writing or ask for a draft:
 
